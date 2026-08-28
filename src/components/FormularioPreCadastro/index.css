@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.pre-cadastro-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+.pre-cadastro-card {
+  padding: 2rem 3rem; 
+  width: 100%;
+  max-width: 900px;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.header-section {
+  text-align: center;
+  margin-bottom: 3.5rem; 
+}
+
+.icon-wrapper {
+  background: linear-gradient(135deg, #3b82f6 0%, #0ea5e9 100%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1.5rem auto;
+  color: white;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+.pre-cadastro-title {
+  color: #f8fafc;
+  margin: 0 0 0.8rem 0; 
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.pre-cadastro-subtitle {
+  color: #94a3b8;
+  margin: 0;
+  font-size: 1rem;
+}
+
+
+.form-section {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 2rem 1.5rem; 
+  margin-bottom: 2.5rem; 
+  background-color: #0f172a;
+  transition: border-color 0.3s ease;
+}
+
+.form-section:hover {
+  border-color: #3b82f6; 
+}
+
+
+.slide-in-right-1 { animation: slideRight 0.5s ease-out 0.1s both; }
+.slide-in-right-2 { animation: slideRight 0.5s ease-out 0.2s both; }
+.slide-in-right-3 { animation: slideRight 0.5s ease-out 0.3s both; }
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.form-section legend {
+  padding: 0 12px;
+  color: #eab308; 
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0f172a;
+  border-radius: 6px;
+  margin-bottom: 1.5rem; 
+}
+
+.legend-icon {
+  color: #eab308;
+}
+
+
+
+.row-group {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 0; 
+  flex-wrap: wrap;
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem; 
+}
+
+.input-group label {
+  color: #cbd5e1;
+  margin-bottom: 0.8rem; 
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.required {
+  color: #ef4444; 
+  font-weight: bold;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #64748b;
+  pointer-events: none;
+  transition: color 0.3s ease;
+}
+
+.status-icon {
+  position: absolute;
+  right: 12px;
+}
+
+.status-icon.success { color: #10b981; } 
+.status-icon.error { color: #ef4444; }
+
+.input-wrapper input,
+.input-wrapper select {
+  width: 100%;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 1rem 1rem 1rem 2.8rem; 
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.input-wrapper:not(:has(.input-icon)) input {
+  padding-left: 1rem;
+}
+
+.input-wrapper input:focus,
+.input-wrapper select:focus {
+  outline: none;
+  border-color: #25D366; 
+  box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.2);
+}
+
+.input-wrapper input:focus + .input-icon,
+.input-wrapper select:focus + .input-icon,
+.input-wrapper:focus-within .input-icon {
+  color: #25D366; 
+}
+
+select {
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Botão  */
+.btn-submit {
+  width: 100%;
+  background: linear-gradient(135deg, #25D366 0%, #16a34a 100%); 
+  color: #ffffff;
+  border: none;
+  padding: 1.2rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1.5rem; 
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  filter: brightness(1.1);
+}
+
+.btn-submit:active {
+  transform: translateY(1px);
+}
+
+/* === RESPONSIVIDADE (MOBILE E TABLETS) === */
+@media (max-width: 768px) {
+  .pre-cadastro-container {
+    padding: 1rem;
+  }
+  
+  .pre-cadastro-card {
+    padding: 1.5rem;
+  }
+
+  .row-group {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .form-section {
+    padding: 1.5rem 1rem;
+  }
+
+  .cep-group, .logradouro-flex, .num-group, .uf-group {
+    width: 100%;
+  }
+
+  .pre-cadastro-title {
+    font-size: 1.4rem;
+  }
+}
